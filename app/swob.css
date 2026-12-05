@@ -170,6 +170,7 @@ body{margin:0}
 .sw footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13.5px;color:var(--muted)}
 .sw footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 .sw footer .fl{display:flex;gap:20px;flex-wrap:wrap}
+.sw footer .community-links{display:inline-flex;gap:inherit}
 .sw footer a:hover{color:var(--text)}
 /* matrix page */
 .sw .matrix-sec{padding:88px 0 100px;min-height:70vh}
